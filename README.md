@@ -28,7 +28,7 @@ full company impact.
 ## Strategic Analysis Projects
 
 ### Anthropic (Claude) — Enterprise Lock-In Strategy
-[Link to Anthropic analysis]
+[[Link to Anthropic analysis]](https://app.notion.com/p/anthropic-analysis-39664d94c6f1802cbbf4c602d6d8bbb6?source=copy_link)
 
 **Key Insight:** Anthropic's strength is enterprise safety/coding. Risk: 80% revenue from 
 enterprises. Recommendation: Develop developer-focused ecosystem to diversify revenue 
@@ -36,16 +36,6 @@ enterprises. Recommendation: Develop developer-focused ecosystem to diversify re
 
 **Metrics:** 70% → 50% enterprise revenue concentration | +30% developer ARR
 
-### ChatGPT (OpenAI) — Enterprise Platform Strategy  
-[Link to ChatGPT analysis]
-
-**Key Insight:** ChatGPT dominates consumer market but faces lock-in risk on enterprise 
-side. Recommendation: Build comprehensive enterprise AI platform (dashboards, governance, 
-integrations) to increase switching costs.
-
-**Metrics:** Enterprise retention >95% | ARR +25% | Multi-product adoption +40%
-
----
 
 ## Skills Demonstrated
 
